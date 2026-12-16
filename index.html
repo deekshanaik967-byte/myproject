@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Product Sale</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #222;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #444;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        .banner {
+            background-color: lightblue;
+            text-align: center;
+            padding: 40px;
+        }
+
+        .products {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            padding: 30px;
+            flex-wrap: wrap;
+        }
+
+        .product {
+            background-color: white;
+            width: 200px;
+            padding: 15px;
+            text-align: center;
+            border-radius: 10px;
+        }
+
+        .product img {
+            width: 150px;
+            height: 120px;
+        }
+
+        button {
+            background-color: green;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+        }
+
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>My Online Store</h1>
+    <p>Welcome to Our Shopping Website</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#products">Products</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+</nav>
+
+<div class="banner">
+    <h2>Big Sale is Here!</h2>
+    <p>Get your favourite products at the best prices.</p>
+    <button>Shop Now</button>
+</div>
+
+<h2 style="text-align:center;">Our Products</h2>
+
+<div class="products" id="products">
+
+    <div class="product">
+        <img src="https://placehold.co/150x120?text=Shoes" alt="Shoes">
+        <h3>Shoes</h3>
+        <p>Price: ₹999</p>
+        <button>Buy Now</button>
+    </div>
+
+    <div class="product">
+        <img src="https://placehold.co/150x120?text=Watch" alt="Watch">
+        <h3>Watch</h3>
+        <p>Price: ₹1499</p>
+        <button>Buy Now</button>
+    </div>
+
+    <div class="product">
+        <img src="https://placehold.co/150x120?text=Bag" alt="Bag">
+        <h3>Bag</h3>
+        <p>Price: ₹799</p>
+        <button>Buy Now</button>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 My Online Store | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
